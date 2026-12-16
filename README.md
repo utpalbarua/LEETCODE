@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/utpalbarua/LEETCODE/tree/master/0067-add-binary) |
+| [0191-number-of-1-bits](https://github.com/utpalbarua/LEETCODE/tree/master/0191-number-of-1-bits) |
 ## Hash Table
 |  |
 | ------- |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/utpalbarua/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/utpalbarua/LEETCODE/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
